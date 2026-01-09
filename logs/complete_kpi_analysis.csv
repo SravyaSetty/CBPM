@@ -1,0 +1,12 @@
+Fault Type,Files,Avg Health,Min Health (30m),Degradation Slope,Trend,Anomaly Events,Diagnosis Stability,Most Common Pattern,Avg Anomaly Rate
+Cocked Bearing with loader,10,76.477,75.61999999999999,1.0175,Improving,1.5,100.0,Persistent Anomalies,45.55583333333333
+Cocked Bearing without loader,10,79.129,76.99000000000001,2.95746,Improving,4.0,75.0,Normal,7.999
+"Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",10,88.16599999999998,81.997,5.66942,Improving,4.0,75.0,Normal,0.0
+Dynamic Unbalance 90 deg without Loader,10,70.27600000000001,69.811,1.3809,Improving,4.0,75.0,Persistent Anomalies,96.0
+Foundation Looseness without Loader,30,74.28200000000001,69.30366666666667,-1.0828600000000002,Degrading,5.0,91.66666666666667,Persistent Anomalies,58.00033333333334
+Inner Race Fault with Loader,60,63.278166666666685,62.53683333333337,-2.406825,Rapid Degradation,5.0,95.83333333333333,Persistent Anomalies,100.0
+Normal,28,88.27499999999998,78.92607142857146,-0.6330892857142858,Degrading,6.0,63.57142857142857,Normal,41.78721649484536
+Normal Data With Loader,10,71.23499999999999,68.176,-0.06999000000000001,Stable,6.0,61.0,Persistent Anomalies,99.333
+Outer Race Fault with loader,60,65.35249999999999,64.56866666666666,-0.34185000000000004,Stable,6.0,95.83333333333333,Persistent Anomalies,100.0
+UB Double Mass without Loader 15.5g 14.06g,10,72.952,65.854,-0.51264,Degrading,6.0,75.0,Persistent Anomalies,96.66499999999999
+UB Single mass without Loader 15.5g,10,82.33000000000001,75.64000000000001,-0.37262,Stable,7.0,75.0,Normal,4.668000000000001

@@ -1,0 +1,12 @@
+,Files,Normal,Faulty,Avg Health %,Avg Anomaly %,Critical Alerts,Warnings
+Normal,28,26,2,88.3,7.9,0,5
+"Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",10,10,0,88.2,0.0,0,0
+UB Single mass without Loader 15.5g,10,10,0,82.3,4.7,0,1
+Cocked Bearing without loader,10,10,0,79.1,8.0,0,10
+Cocked Bearing with loader,10,3,7,76.5,41.3,0,20
+Foundation Looseness without Loader,30,10,20,74.3,58.0,0,44
+UB Double Mass without Loader 15.5g 14.06g,10,0,10,73.0,96.7,0,20
+Normal Data With Loader,10,0,10,71.2,99.3,0,20
+Dynamic Unbalance 90 deg without Loader,10,0,10,70.3,96.0,0,20
+Outer Race Fault with loader,60,0,60,65.4,100.0,0,120
+Inner Race Fault with Loader,60,0,60,63.3,100.0,0,120

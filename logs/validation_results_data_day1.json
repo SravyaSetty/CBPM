@@ -1,0 +1,15 @@
+{
+  "dataset_root": "C:\\Users\\advai\\OneDrive\\Desktop\\CBPM\\cbpm_anomaly_pkg\\data_day1",
+  "overall": {
+    "n_files": 248,
+    "tp": 177,
+    "tn": 26,
+    "fp": 2,
+    "fn": 43,
+    "precision": 0.9888268156424581,
+    "recall": 0.8045454545454546,
+    "f1": 0.8872180451127819,
+    "false_positive_rate_on_normals": 0.07142857142857142
+  },
+  "per_fault_recall": {}
+}

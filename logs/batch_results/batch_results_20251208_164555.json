@@ -1,0 +1,2427 @@
+{
+  "summary": {
+    "total_files": 298,
+    "successful": 298,
+    "failed": 0,
+    "success_rate": 1.0,
+    "faulty_count": 264,
+    "normal_count": 34,
+    "detection_rate": 0.8859060402684564,
+    "override_count": 58,
+    "override_rate": 0.19463087248322147,
+    "avg_anomalous_fraction": 0.6774049217002237,
+    "avg_confidence": 0.9667614955512951,
+    "fault_types": {
+      "Cocked Bearing with loader": 10,
+      "Cocked Bearing without  loader": 10,
+      "Cocked Bearing without loader": 10,
+      "Cocked Bearing without loader UB Double Mass": 10,
+      "Cocker Bearing with Loader": 10,
+      "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g": 10,
+      "Dynamic Unbalance 90 deg without Loader": 10,
+      "Foundation Looseness without Loader": 32,
+      "Inner Race Fault with Loader": 60,
+      "UB Double Mass without Loader 15.5g 14.06g": 12,
+      "Normal Data With Loader": 10,
+      "Normal With Loader": 10,
+      "Outer Race Fault with loader": 60,
+      "UB Single mass without Loader 15.5g": 10
+    },
+    "uncertainty_levels": {
+      "LOW": 191,
+      "MEDIUM": 34,
+      "HIGH": 49,
+      "VERY_HIGH": 24
+    },
+    "processing_time_seconds": 16.072326,
+    "throughput_files_per_second": 18.54118688234671
+  },
+  "errors": [],
+  "processing_time_seconds": 16.072326,
+  "results": [
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6666666666666666,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9701316868316869,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.3333333333333333,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9568572427572428,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.983918425093425,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9881859501609501,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9902731805231805,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9787696396196395,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9776270257520255,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.5333333333333333,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9647911690161691,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9824218919968921,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.985343105968106,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9532846315449256,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9517477449021566,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9531641003060122,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9266545208604031,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9177123122248122,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9638342578445521,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9393871460239107,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9199304843576903,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9881102602734955,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9670870444370444,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9797776714026714,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9642373703638412,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without  loader",
+      "confidence": 0.9384029453117688,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9928287042478221,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9864818033818034,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9911589268030446,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9902273509714686,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9392694102194101,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9775473600473602,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.984602444124503,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9833596921596921,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9511456122824543,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9741709114959115,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9897952741702741,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9920553270803272,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9915863756613758,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.9333333333333333,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.989885101010101,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9957022486772488,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9945837301587301,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Cocked Bearing without loader UB Double Mass",
+      "confidence": 0.9857313852813854,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9276299290034585,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.8,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9689679163429162,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.928065328190328,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9374467740592741,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.5333333333333333,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9691910894660895,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9273185277685276,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.3333333333333333,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9689403809153809,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.5333333333333333,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9687961584711585,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.7333333333333333,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9808179154179155,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.8666666666666667,
+      "predicted_fault": "Cocker Bearing with Loader",
+      "confidence": 0.9737698949198951,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9852083905473611,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9794714421743834,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9562994126788245,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9698997830872831,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.97677592829284,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9810283984533986,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9795848253598253,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.975519325119325,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9495287179051884,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.9724404873448993,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.990511111111111,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9873857938357938,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9970768620268619,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9904895909645909,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9958859177859176,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9911517602767603,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9941760989010988,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9898608058608059,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9975699837199838,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9576778077314841,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Dynamic Unbalance 90 deg without Loader",
+      "confidence": 0.9953204924704926,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9637041175055882,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9511698095749564,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9763939023939024,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9541801728500257,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9523844421645893,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9318395058645057,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9729515022015022,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9835685666185665,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9768503117253118,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9780132071632072,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9743386456136456,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.98746841029341,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9802531847781849,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.983833164058164,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9268003172753172,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.947146608946609,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9191367808117809,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9059399563943681,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9583189976689978,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9924562557812557,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9358168208425558,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.26666666666666666,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9609010244385243,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9876257608132609,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.26666666666666666,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9881445374070373,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9921961704961706,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9832020424020425,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9946250481000481,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9872896524771523,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9976225677644794,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.9963406685906687,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9994662698412698,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9995515873015873,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9931985329485329,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9965668377918377,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9961009259259259,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9979211613549849,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9923693307237424,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9991222222222222,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9996666666666667,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9761715608465609,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9900497354497354,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9953454304954307,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9914647093647094,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9656127354671473,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.994778835978836,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9932216931216931,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9884629222901282,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9899465608465607,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.977643571297983,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9993333333333333,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 1.0,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9919356421356423,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9889488789532909,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 1.0,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9937897907647908,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9912846320346319,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 1.0,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9904701160495276,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9949357383357381,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9407828976578976,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9986759259259259,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9990112433862435,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9468110315610315,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9886485486735488,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9995878306878307,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9725076391201392,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9951646825396824,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9981924603174602,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9956473424723424,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9924596306471307,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9895685735560735,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9998888888888888,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.97125098003848,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9660905990251577,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9795360537610537,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9798594516594518,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.940706009268509,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9876534567284568,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9980203703703704,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9848434639434641,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9775496730121731,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9902144526769528,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9959070216820216,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9919451872201872,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9918364922114922,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9939470002220002,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.972375394050394,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9852356421356422,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Inner Race Fault with Loader",
+      "confidence": 0.9927214447589449,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.4686509000259002,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.22091589336589337,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.22374667739667736,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.3333333333333333,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.5845747537593126,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.4504680177121355,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.45463881390940236,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.39511422466422463,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.32132241843124204,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.38077120787709035,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.30943573501661736,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.4261888870388871,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.2895929373458786,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.3861025104525105,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.4595237068487069,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.43852576220076217,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.3729304038554038,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.441773927923928,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.3925571632071633,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.422616305916306,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.358268068043068,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.4198329614829615,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.5989916065416064,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.6795689893439895,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.6629805768305769,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.6507032689532689,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.6205701104451105,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.3111309641625431,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.3812925703925705,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.32650079642579644,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.8666666666666667,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.3000987704303494,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.26666666666666666,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.5290821907667496,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g",
+      "confidence": 0.4607697367447367,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.5563647248992837,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.5381096774957068,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.552057532037679,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.48567577509636334,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.5221867339087927,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "NORMAL",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Foundation Looseness without Loader",
+      "confidence": 0.48436868977971914,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.8718946928472857,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.9333333333333333,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9571703207467913,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9399191205852969,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9643021972036677,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9777614348614347,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9879763992543407,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9764990819637879,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9671731865084808,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9661386232775938,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal Data With Loader",
+      "confidence": 0.9688674785454198,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9661622784622784,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.8488989468864466,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9627837893587895,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9617267569304336,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.8926848755532967,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.969807270969771,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9431745212576096,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9688330243830241,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9773541375291377,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.8515457045563083,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.931323686767882,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9005504454881775,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9545355224482548,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9542219219534623,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9332482671195906,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9562353062815525,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Normal With Loader",
+      "confidence": 0.9599439042140654,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9380467780041309,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9716936043288212,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9251876532838221,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9818114949864951,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9801655728530729,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9906951511451513,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9821858886483887,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9838479187479188,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9889767773892775,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9937224645724646,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9891489764864765,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9871641774891773,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.988849504199504,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9911485075110075,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9711735939985939,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9803527185777184,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9913821206571208,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9974913086913086,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9900910691160691,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9938366087616086,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9947807257557257,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9576380758130758,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9873153096903097,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9963974506974507,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9895595460095461,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9946040885040885,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9918253931253932,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9920225487475487,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9916677868427868,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9909968651718652,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9951464387464387,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9850177378177377,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9946678728678727,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9891679709179709,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9777751683501683,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9882772546897549,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.97170625994376,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.958778624153624,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9324428206053207,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9764612734487734,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9512015151515153,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9743469789469789,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9897732369482369,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.999505772005772,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9949024096274096,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9920561457061456,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9850775557775558,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.98991822991823,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9891406436156435,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9915828708328711,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9831806970806969,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9750604562104562,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "Outer Race Fault with loader",
+      "confidence": 0.9982682539682539,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9962639730639731,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9877082972582972,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9922308201058202,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9962965367965368,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.993613850963851,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9900714766714767,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9927951058201058,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9910881655381656,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9817370916120917,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 1.0,
+      "predicted_fault": "UB Double Mass without Loader 15.5g 14.06g",
+      "confidence": 0.9879321336071335,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9477226671476673,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9531416763791766,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9297829341954341,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9586710460835461,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9822141414141415,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9744345238095239,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9600691974691974,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9759017422392424,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.957157054982055,
+      "uncertainty_level": "LOW"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "UB Single mass without Loader 15.5g",
+      "confidence": 0.9702723285973285,
+      "uncertainty_level": "LOW"
+    }
+  ]
+}

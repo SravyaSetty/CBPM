@@ -1,0 +1,55 @@
+{
+  "dataset": "data_day2",
+  "threshold": -0.172,
+  "n_files": 123,
+  "n_normal": 23,
+  "n_fault": 100,
+  "standard_prediction": {
+    "tp": 79,
+    "tn": 13,
+    "fp": 10,
+    "fn": 21,
+    "precision": 0.8876404494382022,
+    "recall": 0.79,
+    "f1": 0.8359788359788359,
+    "false_positive_rate_on_normals": 0.43478260869565216
+  },
+  "adaptive_prediction": {
+    "tp": 100,
+    "tn": 13,
+    "fp": 10,
+    "fn": 0,
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1": 0.9523809523809523,
+    "false_positive_rate_on_normals": 0.43478260869565216
+  },
+  "per_fault_recall_standard": {
+    "Dynamic Unbalance 180 deg without Loader": 0.9,
+    "Dynamic Unbalance 90 deg without Loader": 0.5,
+    "Inner Race Fault with Loader - Inner Race Fault Low Severity with UB Single Mass": 1.0,
+    "Level 1": 0.0,
+    "Level 1 with UB Single Mass": 1.0,
+    "Level 2": 1.0,
+    "Level 2 With UB Single Mass": 1.0,
+    "Outer Race Fault High Severity": 1.0,
+    "Outer Race Fault Low Severity": 1.0,
+    "Outer Race Fault Low Severity with UB Double Mass": 1.0,
+    "Outer Race Fault Low Severity with UB Single Mass": 1.0,
+    "UB Single mass without Loader": 0.0
+  },
+  "per_fault_recall_adaptive": {
+    "Dynamic Unbalance 180 deg without Loader": 1.0,
+    "Dynamic Unbalance 90 deg without Loader": 1.0,
+    "Inner Race Fault with Loader - Inner Race Fault Low Severity with UB Single Mass": 1.0,
+    "Level 1": 1.0,
+    "Level 1 with UB Single Mass": 1.0,
+    "Level 2": 1.0,
+    "Level 2 With UB Single Mass": 1.0,
+    "Outer Race Fault High Severity": 1.0,
+    "Outer Race Fault Low Severity": 1.0,
+    "Outer Race Fault Low Severity with UB Double Mass": 1.0,
+    "Outer Race Fault Low Severity with UB Single Mass": 1.0,
+    "UB Single mass without Loader": 1.0
+  }
+}

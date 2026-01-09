@@ -1,0 +1,99 @@
+{
+  "timestamp": "2025-12-19T04:44:03.240298",
+  "datasets": [
+    "data_day1",
+    "data_day2",
+    "data_day3"
+  ],
+  "anomaly_detector": {
+    "data_day1": {
+      "data_day2": {
+        "precision": 0.8947100712105799,
+        "recall": 1.0,
+        "f1_score": 0.9444295302013422,
+        "accuracy": 0.8947100712105799,
+        "true_positives": 1759,
+        "true_negatives": 0,
+        "false_positives": 207,
+        "false_negatives": 0,
+        "n_normal": 207,
+        "n_faults": 1759
+      },
+      "data_day3": {
+        "precision": 0.953001968503937,
+        "recall": 0.9276646706586826,
+        "f1_score": 0.9401626410972206,
+        "accuracy": 0.8969050606440819,
+        "true_positives": 3873,
+        "true_negatives": 416,
+        "false_positives": 191,
+        "false_negatives": 302,
+        "n_normal": 607,
+        "n_faults": 4175
+      }
+    },
+    "data_day2": {
+      "data_day1": {
+        "precision": 0.8872919818456884,
+        "recall": 1.0,
+        "f1_score": 0.9402805611222445,
+        "accuracy": 0.8872919818456884,
+        "true_positives": 3519,
+        "true_negatives": 0,
+        "false_positives": 447,
+        "false_negatives": 0,
+        "n_normal": 447,
+        "n_faults": 3519
+      },
+      "data_day3": {
+        "precision": 0.8730656629025513,
+        "recall": 1.0,
+        "f1_score": 0.9322317740314837,
+        "accuracy": 0.8730656629025513,
+        "true_positives": 4175,
+        "true_negatives": 0,
+        "false_positives": 607,
+        "false_negatives": 0,
+        "n_normal": 607,
+        "n_faults": 4175
+      }
+    },
+    "data_day3": {
+      "data_day1": {
+        "precision": 0.9835869889585198,
+        "recall": 0.9366297243535096,
+        "f1_score": 0.9595342066957787,
+        "accuracy": 0.929904185577408,
+        "true_positives": 3296,
+        "true_negatives": 392,
+        "false_positives": 55,
+        "false_negatives": 223,
+        "n_normal": 447,
+        "n_faults": 3519
+      },
+      "data_day2": {
+        "precision": 0.8947100712105799,
+        "recall": 1.0,
+        "f1_score": 0.9444295302013422,
+        "accuracy": 0.8947100712105799,
+        "true_positives": 1759,
+        "true_negatives": 0,
+        "false_positives": 207,
+        "false_negatives": 0,
+        "n_normal": 207,
+        "n_faults": 1759
+      }
+    }
+  },
+  "fault_classifier": {},
+  "summary": {
+    "anomaly_detector": {
+      "avg_f1_cross_day": 0.9435113738915687,
+      "std_f1_cross_day": 0.008239121399073476
+    },
+    "fault_classifier": {
+      "avg_f1_cross_day": 0.0,
+      "std_f1_cross_day": 0.0
+    }
+  }
+}

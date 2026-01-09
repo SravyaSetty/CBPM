@@ -1,0 +1,18 @@
+from pathlib import Path
+
+# Project root is the package folder itself
+PROJECT_ROOT = Path(__file__).resolve().parents[0]
+
+# Data is inside cbpm_anomaly_pkg\data
+DATA_ROOT = PROJECT_ROOT / "data"
+
+NORMAL_DIR = DATA_ROOT / "normal"   # rpm subfolders inside this
+FAULTS_DIR = DATA_ROOT              # all fault folders directly under data
+
+SAMPLING_INTERVAL = 0.00025
+WINDOW_SECONDS = 1.0
+WINDOW_OVERLAP = 0.5
+
+RANDOM_STATE = 42
+DECISION_THRESHOLD = -0.09471814295918526
+ANOMALY_FRACTION_LIMIT = 0.3

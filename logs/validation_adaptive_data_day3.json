@@ -1,0 +1,55 @@
+{
+  "dataset": "data_day3",
+  "threshold": -0.12,
+  "n_files": 298,
+  "n_normal": 58,
+  "n_fault": 240,
+  "standard_prediction": {
+    "tp": 182,
+    "tn": 34,
+    "fp": 24,
+    "fn": 58,
+    "precision": 0.883495145631068,
+    "recall": 0.7583333333333333,
+    "f1": 0.8161434977578474,
+    "false_positive_rate_on_normals": 0.41379310344827586
+  },
+  "adaptive_prediction": {
+    "tp": 240,
+    "tn": 34,
+    "fp": 24,
+    "fn": 0,
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1": 0.9523809523809523,
+    "false_positive_rate_on_normals": 0.41379310344827586
+  },
+  "per_fault_recall_standard": {
+    "Cocked Bearing with loader": 0.7,
+    "Cocked Bearing without  loader": 0.0,
+    "Cocked Bearing without loader": 0.0,
+    "Cocked Bearing without loader UB Double Mass": 1.0,
+    "Cocker Bearing with Loader": 1.0,
+    "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g": 0.0,
+    "Dynamic Unbalance 90 deg without Loader": 1.0,
+    "Foundation Looseness without Loader": 0.5,
+    "Inner Race Fault with Loader": 1.0,
+    "Outer Race Fault with loader": 1.0,
+    "UB Double Mass without Loader 15.5g 14.06g": 1.0,
+    "UB Single mass without Loader 15.5g": 0.0
+  },
+  "per_fault_recall_adaptive": {
+    "Cocked Bearing with loader": 1.0,
+    "Cocked Bearing without  loader": 1.0,
+    "Cocked Bearing without loader": 1.0,
+    "Cocked Bearing without loader UB Double Mass": 1.0,
+    "Cocker Bearing with Loader": 1.0,
+    "Dynamic Unbalance 180 deg without Loader 15.5g , 14.06 g": 1.0,
+    "Dynamic Unbalance 90 deg without Loader": 1.0,
+    "Foundation Looseness without Loader": 1.0,
+    "Inner Race Fault with Loader": 1.0,
+    "Outer Race Fault with loader": 1.0,
+    "UB Double Mass without Loader 15.5g 14.06g": 1.0,
+    "UB Single mass without Loader 15.5g": 1.0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "email_alerts": false,
+  "auto_report": false,
+  "alert_rules": [
+    {
+      "name": "Critical Fault Detected",
+      "condition": "FAULTY",
+      "severity": "CRITICAL",
+      "cooldown_minutes": 30
+    },
+    {
+      "name": "High Uncertainty Prediction",
+      "condition": "HIGH_UNCERTAINTY",
+      "severity": "WARNING",
+      "cooldown_minutes": 60
+    },
+    {
+      "name": "Low Confidence Classification",
+      "condition": "LOW_CONFIDENCE",
+      "severity": "WARNING",
+      "cooldown_minutes": 60
+    },
+    {
+      "name": "Adaptive Override Applied",
+      "condition": "ADAPTIVE_OVERRIDE",
+      "severity": "WARNING",
+      "cooldown_minutes": 30
+    }
+  ]
+}

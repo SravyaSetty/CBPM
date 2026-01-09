@@ -1,0 +1,191 @@
+{
+  "summary": {
+    "total_files": 20,
+    "successful": 20,
+    "failed": 0,
+    "success_rate": 1.0,
+    "faulty_count": 20,
+    "normal_count": 0,
+    "detection_rate": 1.0,
+    "override_count": 13,
+    "override_rate": 0.65,
+    "avg_anomalous_fraction": 0.24666666666666667,
+    "avg_confidence": 0.978770514681397,
+    "fault_types": {
+      "Cocked Bearing with loader": 10,
+      "Cocked Bearing without loader": 10
+    },
+    "uncertainty_levels": {
+      "LOW": 0,
+      "MEDIUM": 2,
+      "HIGH": 8,
+      "VERY_HIGH": 10
+    },
+    "processing_time_seconds": 4.312154,
+    "throughput_files_per_second": 4.638053279173239
+  },
+  "errors": [],
+  "processing_time_seconds": 4.312154,
+  "results": [
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.3333333333333333,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9568572427572428,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6666666666666666,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9701316868316868,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.983918425093425,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.5333333333333333,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9647911690161691,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9881859501609501,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.6,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9787696396196395,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "3.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9928287042478221,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9776270257520255,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9824218919968921,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "2.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9881102602734957,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "10.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9797776714026714,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9902731805231805,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "1.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9670870444370444,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "4.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9911589268030446,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.4,
+      "predicted_fault": "Cocked Bearing with loader",
+      "confidence": 0.9853431059681059,
+      "uncertainty_level": "VERY_HIGH"
+    },
+    {
+      "file_name": "5.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9864818033818034,
+      "uncertainty_level": "MEDIUM"
+    },
+    {
+      "file_name": "9.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.13333333333333333,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9392694102194101,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "6.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.0,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9902273509714686,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "7.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.06666666666666667,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.9775473600473602,
+      "uncertainty_level": "HIGH"
+    },
+    {
+      "file_name": "8.csv",
+      "decision": "FAULTY",
+      "anomalous_fraction": 0.2,
+      "predicted_fault": "Cocked Bearing without loader",
+      "confidence": 0.984602444124503,
+      "uncertainty_level": "HIGH"
+    }
+  ]
+}

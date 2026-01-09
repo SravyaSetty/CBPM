@@ -1,0 +1,102 @@
+{
+  "dataset_root": "C:\\Users\\advai\\OneDrive\\Desktop\\CBPM\\cbpm_anomaly_pkg\\data_day2",
+  "overall": {
+    "n_files": 123,
+    "tp": 79,
+    "tn": 13,
+    "fp": 10,
+    "fn": 21,
+    "precision": 0.8876404494382022,
+    "recall": 0.79,
+    "f1": 0.8359788359788359,
+    "false_positive_rate_on_normals": 0.43478260869565216
+  },
+  "per_fault_recall": {
+    "Dynamic Unbalance 180 deg without Loader": 0.9,
+    "Dynamic Unbalance 90 deg without Loader": 0.5,
+    "Inner Race Fault with Loader - Inner Race Fault Low Severity with UB Single Mass": 1.0,
+    "Level 1": 0.0,
+    "Level 1 with UB Single Mass": 1.0,
+    "Level 2": 1.0,
+    "Level 2 With UB Single Mass": 1.0,
+    "Outer Race Fault High Severity": 1.0,
+    "Outer Race Fault Low Severity": 1.0,
+    "Outer Race Fault Low Severity with UB Double Mass": 1.0,
+    "Outer Race Fault Low Severity with UB Single Mass": 1.0,
+    "UB Single mass without Loader": 0.0
+  },
+  "per_fault_details": {
+    "Dynamic Unbalance 180 deg without Loader": {
+      "recall": 0.9,
+      "n_files": 10,
+      "tp": 9,
+      "fn": 1
+    },
+    "Dynamic Unbalance 90 deg without Loader": {
+      "recall": 0.5,
+      "n_files": 10,
+      "tp": 5,
+      "fn": 5
+    },
+    "Inner Race Fault with Loader - Inner Race Fault Low Severity with UB Single Mass": {
+      "recall": 1.0,
+      "n_files": 10,
+      "tp": 10,
+      "fn": 0
+    },
+    "Level 1": {
+      "recall": 0.0,
+      "n_files": 5,
+      "tp": 0,
+      "fn": 5
+    },
+    "Level 1 with UB Single Mass": {
+      "recall": 1.0,
+      "n_files": 5,
+      "tp": 5,
+      "fn": 0
+    },
+    "Level 2": {
+      "recall": 1.0,
+      "n_files": 5,
+      "tp": 5,
+      "fn": 0
+    },
+    "Level 2 With UB Single Mass": {
+      "recall": 1.0,
+      "n_files": 5,
+      "tp": 5,
+      "fn": 0
+    },
+    "Outer Race Fault High Severity": {
+      "recall": 1.0,
+      "n_files": 10,
+      "tp": 10,
+      "fn": 0
+    },
+    "Outer Race Fault Low Severity": {
+      "recall": 1.0,
+      "n_files": 10,
+      "tp": 10,
+      "fn": 0
+    },
+    "Outer Race Fault Low Severity with UB Double Mass": {
+      "recall": 1.0,
+      "n_files": 10,
+      "tp": 10,
+      "fn": 0
+    },
+    "Outer Race Fault Low Severity with UB Single Mass": {
+      "recall": 1.0,
+      "n_files": 10,
+      "tp": 10,
+      "fn": 0
+    },
+    "UB Single mass without Loader": {
+      "recall": 0.0,
+      "n_files": 10,
+      "tp": 0,
+      "fn": 10
+    }
+  }
+}
